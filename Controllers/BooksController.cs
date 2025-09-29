@@ -110,5 +110,13 @@ namespace BookStoreApi.Controllers
             var books = await _bookService.SearchByNameAsync(name);
             return Ok(_mapper.Map<IEnumerable<BookStoreApi.DTO.BookDto>>(books));
         }
+        
+        [HttpGet("crash")]
+        public IActionResult Crash()
+        {
+            // exception
+            throw new InvalidOperationException("This is a test exception from /api/Books/crash");
+        }
+
     }
 }
