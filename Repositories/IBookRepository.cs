@@ -12,4 +12,7 @@ public interface IBookRepository
 
     // Search by book title
     Task<IEnumerable<Book>> SearchByNameAsync(string name);
+    
+    IQueryable<Book> GetBooksQueryable();
+
 }

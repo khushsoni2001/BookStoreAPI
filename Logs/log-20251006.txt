@@ -1,0 +1,254 @@
+2025-10-06 12:19:49.353 +05:30 [INF] Now listening on: http://localhost:5231
+2025-10-06 12:19:49.635 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-06 12:19:49.890 +05:30 [INF] Hosting environment: Development
+2025-10-06 12:19:50.011 +05:30 [INF] Content root path: C:\Users\KhushSoni\RiderProjects\BookStoreApi\BookStoreApi
+2025-10-06 12:19:50.627 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger/index.html - null null
+2025-10-06 12:19:51.545 +05:30 [INF] HTTP GET /swagger/index.html responded 200 in 770.6367 ms
+2025-10-06 12:19:52.226 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger/index.html - 200 null text/html;charset=utf-8 1682.967ms
+2025-10-06 12:19:52.952 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger/v1/swagger.json - null null
+2025-10-06 12:19:53.551 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 579.5941 ms
+2025-10-06 12:19:53.561 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 609.2819ms
+2025-10-06 12:20:28.969 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5231/api/Books - null null
+2025-10-06 12:20:28.995 +05:30 [WRN] Failed to determine the https port for redirect.
+2025-10-06 12:20:29.009 +05:30 [INF] Executing endpoint 'BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi)'
+2025-10-06 12:20:29.076 +05:30 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll(Int32, Int32, System.String, System.String) on controller BookStoreApi.Controllers.BooksController (BookStoreApi).
+2025-10-06 12:20:30.413 +05:30 [INF] Executing action method BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi) - Validation state: "Valid"
+2025-10-06 12:20:30.452 +05:30 [INF] Fetching books with pagination and filtering
+2025-10-06 12:20:40.179 +05:30 [ERR] An error occurred using the connection to database 'BookStoreDB' on server 'tcp://localhost:5432'.
+2025-10-06 12:20:40.345 +05:30 [ERR] An exception occurred while iterating over the results of a query for context type 'BookStoreApi.Data.BookDbContext'.
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure.
+ ---> Npgsql.NpgsqlException (0x80004005): Failed to connect to 127.0.0.1:5432
+ ---> System.Net.Sockets.SocketException (10061): No connection could be made because the target machine actively refused it.
+   at Npgsql.Internal.NpgsqlConnector.Connect(NpgsqlTimeout timeout)
+   at Npgsql.Internal.NpgsqlConnector.Connect(NpgsqlTimeout timeout)
+   at Npgsql.Internal.NpgsqlConnector.RawOpen(SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.<Open>g__OpenCore|214_1(NpgsqlConnector conn, SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.OpenNewConnector(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.<Get>g__RentAsync|33_0(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.Open()
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   --- End of inner exception stack trace ---
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure.
+ ---> Npgsql.NpgsqlException (0x80004005): Failed to connect to 127.0.0.1:5432
+ ---> System.Net.Sockets.SocketException (10061): No connection could be made because the target machine actively refused it.
+   at Npgsql.Internal.NpgsqlConnector.Connect(NpgsqlTimeout timeout)
+   at Npgsql.Internal.NpgsqlConnector.Connect(NpgsqlTimeout timeout)
+   at Npgsql.Internal.NpgsqlConnector.RawOpen(SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.<Open>g__OpenCore|214_1(NpgsqlConnector conn, SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.OpenNewConnector(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.<Get>g__RentAsync|33_0(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.Open()
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   --- End of inner exception stack trace ---
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+2025-10-06 12:20:40.501 +05:30 [INF] Executed action BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi) in 11399.4663ms
+2025-10-06 12:20:40.521 +05:30 [INF] Executed endpoint 'BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi)'
+2025-10-06 12:20:40.539 +05:30 [ERR] Unhandled exception while processing GET /api/Books
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure.
+ ---> Npgsql.NpgsqlException (0x80004005): Failed to connect to 127.0.0.1:5432
+ ---> System.Net.Sockets.SocketException (10061): No connection could be made because the target machine actively refused it.
+   at Npgsql.Internal.NpgsqlConnector.Connect(NpgsqlTimeout timeout)
+   at Npgsql.Internal.NpgsqlConnector.Connect(NpgsqlTimeout timeout)
+   at Npgsql.Internal.NpgsqlConnector.RawOpen(SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.<Open>g__OpenCore|214_1(NpgsqlConnector conn, SslMode sslMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.OpenNewConnector(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.PoolingDataSource.<Get>g__RentAsync|33_0(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.<Open>g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlConnection.Open()
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   --- End of inner exception stack trace ---
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+   at System.Linq.Enumerable.TryGetSingle[TSource](IEnumerable`1 source, Boolean& found)
+   at lambda_method6(Closure, QueryContext)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteCore[TResult](Expression query, Boolean async, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.Execute[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.Internal.EntityQueryProvider.Execute[TResult](Expression expression)
+   at BookStoreApi.Controllers.BooksController.GetAll(Int32 page, Int32 pageSize, String title, String author) in C:\Users\KhushSoni\RiderProjects\BookStoreApi\BookStoreApi\Controllers\BooksController.cs:line 41
+   at lambda_method2(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at BookStoreApi.Middleware.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\Users\KhushSoni\RiderProjects\BookStoreApi\BookStoreApi\Middleware\GlobalExceptionMiddleware.cs:line 27
+2025-10-06 12:20:40.765 +05:30 [ERR] HTTP GET /api/Books responded 500 in 11779.8441 ms
+2025-10-06 12:20:40.855 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5231/api/Books - 500 null application/json 11886.083ms
+2025-10-06 12:23:02.904 +05:30 [INF] Application is shutting down...
+2025-10-06 12:24:00.228 +05:30 [INF] Now listening on: http://localhost:5231
+2025-10-06 12:24:00.468 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-06 12:24:00.560 +05:30 [INF] Hosting environment: Development
+2025-10-06 12:24:00.725 +05:30 [INF] Content root path: C:\Users\KhushSoni\RiderProjects\BookStoreApi\BookStoreApi
+2025-10-06 12:24:22.501 +05:30 [INF] Now listening on: http://localhost:5231
+2025-10-06 12:24:22.598 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-06 12:24:22.602 +05:30 [INF] Hosting environment: Development
+2025-10-06 12:24:22.609 +05:30 [INF] Content root path: C:\Users\KhushSoni\RiderProjects\BookStoreApi\BookStoreApi
+2025-10-06 12:24:22.972 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger/index.html - null null
+2025-10-06 12:24:23.334 +05:30 [INF] HTTP GET /swagger/index.html responded 200 in 278.3546 ms
+2025-10-06 12:24:23.454 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger/index.html - 200 null text/html;charset=utf-8 484.4666ms
+2025-10-06 12:24:23.928 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger/v1/swagger.json - null null
+2025-10-06 12:24:24.170 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 227.3296 ms
+2025-10-06 12:24:24.178 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 250.4969ms
+2025-10-06 12:24:36.834 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5231/api/Books - null null
+2025-10-06 12:24:36.961 +05:30 [WRN] Failed to determine the https port for redirect.
+2025-10-06 12:24:36.987 +05:30 [INF] Executing endpoint 'BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi)'
+2025-10-06 12:24:37.098 +05:30 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll(Int32, Int32, System.String, System.String) on controller BookStoreApi.Controllers.BooksController (BookStoreApi).
+2025-10-06 12:24:37.739 +05:30 [INF] Fetching books with pagination and filtering
+2025-10-06 12:24:41.011 +05:30 [INF] Executed DbCommand (55ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Books" AS b
+2025-10-06 12:24:41.265 +05:30 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2025-10-06 12:24:41.272 +05:30 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2025-10-06 12:24:41.492 +05:30 [INF] Executed DbCommand (23ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."Author", b."Price", b."Title"
+FROM "Books" AS b
+LIMIT @__p_1 OFFSET @__p_0
+2025-10-06 12:24:41.564 +05:30 [INF] Executing OkObjectResult, writing value of type 'BookStoreApi.Models.PagedResponse`1[[BookStoreApi.DTO.BookDto, BookStoreApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-06 12:24:41.634 +05:30 [INF] Executed action BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi) in 4522.7282ms
+2025-10-06 12:24:41.637 +05:30 [INF] Executed endpoint 'BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi)'
+2025-10-06 12:24:41.640 +05:30 [INF] HTTP GET /api/Books responded 200 in 4697.0890 ms
+2025-10-06 12:24:41.666 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5231/api/Books - 200 null application/json; charset=utf-8 4830.7195ms
+2025-10-06 12:41:13.255 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5231/api/Books?page=2&pageSize=3 - null null
+2025-10-06 12:41:13.263 +05:30 [INF] Executing endpoint 'BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi)'
+2025-10-06 12:41:13.268 +05:30 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll(Int32, Int32, System.String, System.String) on controller BookStoreApi.Controllers.BooksController (BookStoreApi).
+2025-10-06 12:41:13.318 +05:30 [INF] Fetching books with pagination and filtering
+2025-10-06 12:41:13.429 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Books" AS b
+2025-10-06 12:41:13.441 +05:30 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2025-10-06 12:41:13.450 +05:30 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2025-10-06 12:41:13.478 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."Author", b."Price", b."Title"
+FROM "Books" AS b
+LIMIT @__p_0 OFFSET @__p_0
+2025-10-06 12:41:13.489 +05:30 [INF] Executing OkObjectResult, writing value of type 'BookStoreApi.Models.PagedResponse`1[[BookStoreApi.DTO.BookDto, BookStoreApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-06 12:41:13.499 +05:30 [INF] Executed action BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi) in 226.1987ms
+2025-10-06 12:41:13.502 +05:30 [INF] Executed endpoint 'BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi)'
+2025-10-06 12:41:13.503 +05:30 [INF] HTTP GET /api/Books responded 200 in 241.3621 ms
+2025-10-06 12:41:13.507 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5231/api/Books?page=2&pageSize=3 - 200 null application/json; charset=utf-8 251.9893ms
+2025-10-06 12:43:31.328 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5231/api/Books?page=2&pageSize=5 - null null
+2025-10-06 12:43:31.335 +05:30 [INF] Executing endpoint 'BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi)'
+2025-10-06 12:43:31.337 +05:30 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll(Int32, Int32, System.String, System.String) on controller BookStoreApi.Controllers.BooksController (BookStoreApi).
+2025-10-06 12:43:31.357 +05:30 [INF] Fetching books with pagination and filtering
+2025-10-06 12:43:31.559 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Books" AS b
+2025-10-06 12:43:31.572 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."Author", b."Price", b."Title"
+FROM "Books" AS b
+LIMIT @__p_0 OFFSET @__p_0
+2025-10-06 12:43:31.579 +05:30 [INF] Executing OkObjectResult, writing value of type 'BookStoreApi.Models.PagedResponse`1[[BookStoreApi.DTO.BookDto, BookStoreApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-06 12:43:31.589 +05:30 [INF] Executed action BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi) in 249.2761ms
+2025-10-06 12:43:31.595 +05:30 [INF] Executed endpoint 'BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi)'
+2025-10-06 12:43:31.606 +05:30 [INF] HTTP GET /api/Books responded 200 in 270.8218 ms
+2025-10-06 12:43:31.611 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5231/api/Books?page=2&pageSize=5 - 200 null application/json; charset=utf-8 283.1496ms
+2025-10-06 12:44:08.702 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5231/api/Books?page=1&pageSize=2 - null null
+2025-10-06 12:44:08.708 +05:30 [INF] Executing endpoint 'BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi)'
+2025-10-06 12:44:08.723 +05:30 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll(Int32, Int32, System.String, System.String) on controller BookStoreApi.Controllers.BooksController (BookStoreApi).
+2025-10-06 12:44:08.727 +05:30 [INF] Fetching books with pagination and filtering
+2025-10-06 12:44:08.731 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Books" AS b
+2025-10-06 12:44:08.738 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."Author", b."Price", b."Title"
+FROM "Books" AS b
+LIMIT @__p_1 OFFSET @__p_0
+2025-10-06 12:44:08.741 +05:30 [INF] Executing OkObjectResult, writing value of type 'BookStoreApi.Models.PagedResponse`1[[BookStoreApi.DTO.BookDto, BookStoreApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-06 12:44:08.743 +05:30 [INF] Executed action BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi) in 16.4464ms
+2025-10-06 12:44:08.745 +05:30 [INF] Executed endpoint 'BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi)'
+2025-10-06 12:44:08.768 +05:30 [INF] HTTP GET /api/Books responded 200 in 60.8245 ms
+2025-10-06 12:44:08.772 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5231/api/Books?page=1&pageSize=2 - 200 null application/json; charset=utf-8 70.0332ms
+2025-10-06 12:45:59.743 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5231/api/Books?author=Martin - null null
+2025-10-06 12:45:59.749 +05:30 [INF] Executing endpoint 'BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi)'
+2025-10-06 12:45:59.751 +05:30 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll(Int32, Int32, System.String, System.String) on controller BookStoreApi.Controllers.BooksController (BookStoreApi).
+2025-10-06 12:45:59.761 +05:30 [INF] Fetching books with pagination and filtering
+2025-10-06 12:45:59.837 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[@__author_0_contains='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Books" AS b
+WHERE b."Author" LIKE @__author_0_contains
+2025-10-06 12:45:59.847 +05:30 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2025-10-06 12:45:59.851 +05:30 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2025-10-06 12:45:59.872 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@__author_0_contains='?', @__p_2='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."Author", b."Price", b."Title"
+FROM "Books" AS b
+WHERE b."Author" LIKE @__author_0_contains
+LIMIT @__p_2 OFFSET @__p_1
+2025-10-06 12:45:59.884 +05:30 [INF] Executing OkObjectResult, writing value of type 'BookStoreApi.Models.PagedResponse`1[[BookStoreApi.DTO.BookDto, BookStoreApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-06 12:45:59.890 +05:30 [INF] Executed action BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi) in 129.5971ms
+2025-10-06 12:45:59.907 +05:30 [INF] Executed endpoint 'BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi)'
+2025-10-06 12:45:59.923 +05:30 [INF] HTTP GET /api/Books responded 200 in 173.3094 ms
+2025-10-06 12:45:59.938 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5231/api/Books?author=Martin - 200 null application/json; charset=utf-8 194.8347ms
+2025-10-06 12:46:27.957 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5231/api/Books?author=Robert - null null
+2025-10-06 12:46:27.964 +05:30 [INF] Executing endpoint 'BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi)'
+2025-10-06 12:46:27.966 +05:30 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll(Int32, Int32, System.String, System.String) on controller BookStoreApi.Controllers.BooksController (BookStoreApi).
+2025-10-06 12:46:27.982 +05:30 [INF] Fetching books with pagination and filtering
+2025-10-06 12:46:28.040 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[@__author_0_contains='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Books" AS b
+WHERE b."Author" LIKE @__author_0_contains
+2025-10-06 12:46:28.049 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@__author_0_contains='?', @__p_2='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."Author", b."Price", b."Title"
+FROM "Books" AS b
+WHERE b."Author" LIKE @__author_0_contains
+LIMIT @__p_2 OFFSET @__p_1
+2025-10-06 12:46:28.057 +05:30 [INF] Executing OkObjectResult, writing value of type 'BookStoreApi.Models.PagedResponse`1[[BookStoreApi.DTO.BookDto, BookStoreApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-06 12:46:28.060 +05:30 [INF] Executed action BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi) in 78.383ms
+2025-10-06 12:46:28.065 +05:30 [INF] Executed endpoint 'BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi)'
+2025-10-06 12:46:28.069 +05:30 [INF] HTTP GET /api/Books responded 200 in 105.7142 ms
+2025-10-06 12:46:28.075 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5231/api/Books?author=Robert - 200 null application/json; charset=utf-8 117.6706ms
+2025-10-06 12:47:11.772 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5231/api/Books?title=Clean - null null
+2025-10-06 12:47:11.778 +05:30 [INF] Executing endpoint 'BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi)'
+2025-10-06 12:47:11.787 +05:30 [INF] Route matched with {action = "GetAll", controller = "Books"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAll(Int32, Int32, System.String, System.String) on controller BookStoreApi.Controllers.BooksController (BookStoreApi).
+2025-10-06 12:47:11.792 +05:30 [INF] Fetching books with pagination and filtering
+2025-10-06 12:47:11.803 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__title_0_contains='?'], CommandType='"Text"', CommandTimeout='30']
+SELECT count(*)::int
+FROM "Books" AS b
+WHERE b."Title" LIKE @__title_0_contains
+2025-10-06 12:47:11.808 +05:30 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2025-10-06 12:47:11.810 +05:30 [WRN] The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+2025-10-06 12:47:11.820 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@__title_0_contains='?', @__p_2='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."Author", b."Price", b."Title"
+FROM "Books" AS b
+WHERE b."Title" LIKE @__title_0_contains
+LIMIT @__p_2 OFFSET @__p_1
+2025-10-06 12:47:11.825 +05:30 [INF] Executing OkObjectResult, writing value of type 'BookStoreApi.Models.PagedResponse`1[[BookStoreApi.DTO.BookDto, BookStoreApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-06 12:47:11.828 +05:30 [INF] Executed action BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi) in 36.0546ms
+2025-10-06 12:47:11.834 +05:30 [INF] Executed endpoint 'BookStoreApi.Controllers.BooksController.GetAll (BookStoreApi)'
+2025-10-06 12:47:11.838 +05:30 [INF] HTTP GET /api/Books responded 200 in 59.3813 ms
+2025-10-06 12:47:11.842 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5231/api/Books?title=Clean - 200 null application/json; charset=utf-8 70.7942ms
+2025-10-06 13:47:36.463 +05:30 [INF] Application is shutting down...

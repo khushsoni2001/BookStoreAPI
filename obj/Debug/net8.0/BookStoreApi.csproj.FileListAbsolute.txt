@@ -148,3 +148,7 @@ C:\Users\KhushSoni\RiderProjects\BookStoreApi\BookStoreApi\bin\Debug\net8.0\Seri
 C:\Users\KhushSoni\RiderProjects\BookStoreApi\BookStoreApi\bin\Debug\net8.0\Serilog.Sinks.Console.dll
 C:\Users\KhushSoni\RiderProjects\BookStoreApi\BookStoreApi\bin\Debug\net8.0\Serilog.Sinks.Debug.dll
 C:\Users\KhushSoni\RiderProjects\BookStoreApi\BookStoreApi\bin\Debug\net8.0\Serilog.Sinks.File.dll
+C:\Users\KhushSoni\RiderProjects\BookStoreApi\BookStoreApi\obj\Debug\net8.0\BookStoreApi.sourcelink.json
+C:\Users\KhushSoni\RiderProjects\BookStoreApi\BookStoreApi\bin\Debug\net8.0\FluentValidation.dll
+C:\Users\KhushSoni\RiderProjects\BookStoreApi\BookStoreApi\bin\Debug\net8.0\FluentValidation.AspNetCore.dll
+C:\Users\KhushSoni\RiderProjects\BookStoreApi\BookStoreApi\bin\Debug\net8.0\FluentValidation.DependencyInjectionExtensions.dll

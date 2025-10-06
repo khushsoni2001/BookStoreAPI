@@ -1,0 +1,89 @@
+2025-09-29 15:46:55.318 +05:30 [INF] Now listening on: http://localhost:5231
+2025-09-29 15:46:55.614 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 15:46:55.740 +05:30 [INF] Hosting environment: Development
+2025-09-29 15:46:55.743 +05:30 [INF] Content root path: C:\Users\KhushSoni\RiderProjects\BookStoreApi\BookStoreApi
+2025-09-29 15:46:56.471 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger/index.html - null null
+2025-09-29 15:46:57.789 +05:30 [INF] HTTP GET /swagger/index.html responded 200 in 1084.4964 ms
+2025-09-29 15:46:58.455 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger/index.html - 200 null text/html;charset=utf-8 1990.9142ms
+2025-09-29 15:46:58.595 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger/favicon-32x32.png - null null
+2025-09-29 15:46:58.731 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger/v1/swagger.json - null null
+2025-09-29 15:46:58.807 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-09-29 15:46:58.926 +05:30 [INF] HTTP GET /swagger/favicon-32x32.png responded 200 in 153.4379 ms
+2025-09-29 15:46:59.003 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger/favicon-32x32.png - 200 628 image/png 408.7492ms
+2025-09-29 15:46:59.305 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 446.2035 ms
+2025-09-29 15:46:59.318 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 587.818ms
+2025-09-29 15:47:09.035 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5231/api/Books/crash - null null
+2025-09-29 15:47:09.099 +05:30 [WRN] Failed to determine the https port for redirect.
+2025-09-29 15:47:09.134 +05:30 [INF] Executing endpoint 'BookStoreApi.Controllers.BooksController.Crash (BookStoreApi)'
+2025-09-29 15:47:09.212 +05:30 [INF] Route matched with {action = "Crash", controller = "Books"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Crash() on controller BookStoreApi.Controllers.BooksController (BookStoreApi).
+2025-09-29 15:47:10.281 +05:30 [INF] Executing action method BookStoreApi.Controllers.BooksController.Crash (BookStoreApi) - Validation state: "Valid"
+2025-09-29 15:47:10.324 +05:30 [INF] Executed action BookStoreApi.Controllers.BooksController.Crash (BookStoreApi) in 1089.2667ms
+2025-09-29 15:47:10.334 +05:30 [INF] Executed endpoint 'BookStoreApi.Controllers.BooksController.Crash (BookStoreApi)'
+2025-09-29 15:47:10.345 +05:30 [ERR] Unhandled exception while processing GET /api/Books/crash
+System.InvalidOperationException: This is a test exception from /api/Books/crash
+   at BookStoreApi.Controllers.BooksController.Crash() in C:\Users\KhushSoni\RiderProjects\BookStoreApi\BookStoreApi\Controllers\BooksController.cs:line 118
+   at lambda_method2(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Logged|12_1(ControllerActionInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at BookStoreApi.Middleware.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\Users\KhushSoni\RiderProjects\BookStoreApi\BookStoreApi\Middleware\GlobalExceptionMiddleware.cs:line 27
+2025-09-29 15:47:10.716 +05:30 [ERR] HTTP GET /api/Books/crash responded 500 in 1635.4245 ms
+2025-09-29 15:47:10.748 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5231/api/Books/crash - 500 null application/json 1713.1762ms
+2025-09-29 15:50:01.207 +05:30 [INF] Application is shutting down...
+2025-09-29 17:50:58.956 +05:30 [INF] Now listening on: http://localhost:5231
+2025-09-29 17:50:59.614 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-09-29 17:51:00.003 +05:30 [INF] Hosting environment: Development
+2025-09-29 17:51:01.467 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger/index.html - null null
+2025-09-29 17:51:01.811 +05:30 [INF] Content root path: C:\Users\KhushSoni\RiderProjects\BookStoreApi\BookStoreApi
+2025-09-29 17:51:02.930 +05:30 [INF] HTTP GET /swagger/index.html responded 200 in 834.6437 ms
+2025-09-29 17:51:03.299 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger/index.html - 200 null text/html;charset=utf-8 1847.1692ms
+2025-09-29 17:51:03.619 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5231/swagger/v1/swagger.json - null null
+2025-09-29 17:51:04.094 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 450.5764 ms
+2025-09-29 17:51:04.101 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5231/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 484.1901ms
+2025-09-29 17:55:46.188 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5231/api/Books - application/json 101
+2025-09-29 17:55:46.219 +05:30 [WRN] Failed to determine the https port for redirect.
+2025-09-29 17:55:46.247 +05:30 [INF] Executing endpoint 'BookStoreApi.Controllers.BooksController.Create (BookStoreApi)'
+2025-09-29 17:55:46.412 +05:30 [INF] Route matched with {action = "Create", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(BookStoreApi.DTO.CreateBook) on controller BookStoreApi.Controllers.BooksController (BookStoreApi).
+2025-09-29 17:55:47.961 +05:30 [INF] Executing action method BookStoreApi.Controllers.BooksController.Create (BookStoreApi) - Validation state: "Valid"
+2025-09-29 17:55:56.265 +05:30 [INF] Executed DbCommand (904ms) [Parameters=[@p0='?', @p1='?' (DbType = Decimal), @p2='?'], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Books" ("Author", "Price", "Title")
+VALUES (@p0, @p1, @p2)
+RETURNING "Id";
+2025-09-29 17:55:58.365 +05:30 [INF] Book created: Harry Potter & the Philosopher's Stone
+2025-09-29 17:55:58.764 +05:30 [INF] Executed action method BookStoreApi.Controllers.BooksController.Create (BookStoreApi), returned result Microsoft.AspNetCore.Mvc.CreatedAtActionResult in 10776.7582ms.
+2025-09-29 17:55:58.813 +05:30 [INF] Executing CreatedAtActionResult, writing value of type 'BookStoreApi.DTO.BookDto'.
+2025-09-29 17:55:58.958 +05:30 [INF] Executed action BookStoreApi.Controllers.BooksController.Create (BookStoreApi) in 12269.0346ms
+2025-09-29 17:55:58.968 +05:30 [INF] Executed endpoint 'BookStoreApi.Controllers.BooksController.Create (BookStoreApi)'
+2025-09-29 17:55:58.987 +05:30 [INF] HTTP POST /api/Books responded 201 in 12779.1631 ms
+2025-09-29 17:55:59.056 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5231/api/Books - 201 null application/json; charset=utf-8 12868.3301ms
+2025-09-29 17:58:00.593 +05:30 [INF] Request starting HTTP/1.1 PUT http://localhost:5231/api/Books/7 - application/json 101
+2025-09-29 17:58:01.633 +05:30 [INF] Executing endpoint 'BookStoreApi.Controllers.BooksController.Update (BookStoreApi)'
+2025-09-29 17:58:01.834 +05:30 [INF] Route matched with {action = "Update", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(Int32, BookStoreApi.DTO.UpdateBook) on controller BookStoreApi.Controllers.BooksController (BookStoreApi).
+2025-09-29 17:58:02.022 +05:30 [INF] Executing action method BookStoreApi.Controllers.BooksController.Update (BookStoreApi) - Validation state: "Valid"
+2025-09-29 17:58:04.473 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT b."Id", b."Author", b."Price", b."Title"
+FROM "Books" AS b
+WHERE b."Id" = @__p_0
+LIMIT 1
+2025-09-29 17:58:04.715 +05:30 [INF] Executed DbCommand (66ms) [Parameters=[@p3='?' (DbType = Int32), @p0='?', @p1='?' (DbType = Decimal), @p2='?'], CommandType='"Text"', CommandTimeout='30']
+UPDATE "Books" SET "Author" = @p0, "Price" = @p1, "Title" = @p2
+WHERE "Id" = @p3;
+2025-09-29 17:58:04.799 +05:30 [INF] Book with ID 7 updated successfully
+2025-09-29 17:58:04.806 +05:30 [INF] Executed action method BookStoreApi.Controllers.BooksController.Update (BookStoreApi), returned result Microsoft.AspNetCore.Mvc.NoContentResult in 2732.9917ms.
+2025-09-29 17:58:04.838 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 204
+2025-09-29 17:58:04.848 +05:30 [INF] Executed action BookStoreApi.Controllers.BooksController.Update (BookStoreApi) in 2948.6126ms
+2025-09-29 17:58:04.854 +05:30 [INF] Executed endpoint 'BookStoreApi.Controllers.BooksController.Update (BookStoreApi)'
+2025-09-29 17:58:04.871 +05:30 [INF] HTTP PUT /api/Books/7 responded 204 in 3237.4802 ms
+2025-09-29 17:58:04.898 +05:30 [INF] Request finished HTTP/1.1 PUT http://localhost:5231/api/Books/7 - 204 null null 4305.0462ms
+2025-09-29 18:14:25.396 +05:30 [INF] Application is shutting down...

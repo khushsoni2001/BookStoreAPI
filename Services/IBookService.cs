@@ -9,4 +9,6 @@ public interface IBookService
     Task<Book> UpdateAsync(int id, Book book);
     Task<bool> DeleteAsync(int id);
     Task<IEnumerable<Book>> SearchByNameAsync(string name);
+
+    IQueryable<Book> GetBooksQueryable();
 }

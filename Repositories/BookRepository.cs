@@ -55,4 +55,9 @@ public class BookRepository : IBookRepository
             .Where(b => b.Title.Contains(name))
             .ToListAsync();
     }
+
+    public IQueryable<Book> GetBooksQueryable()
+    {
+        return _context.Books.AsNoTracking();
+    }
 }

@@ -33,5 +33,11 @@ public class BookService : IBookService
         await _repository.DeleteAsync(id);
         return true;
     }
+
+    public IQueryable<Book> GetBooksQueryable()
+    {
+        return _repository.GetBooksQueryable();
+    }
+
     public Task<IEnumerable<Book>> SearchByNameAsync(string name) => _repository.SearchByNameAsync(name);
 }

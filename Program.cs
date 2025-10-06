@@ -6,8 +6,16 @@ using Microsoft.EntityFrameworkCore;
 using Serilog;
 using BookStoreApi.Mappings;
 using BookStoreApi.Middleware;
+using FluentValidation.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
+
+builder.Services
+    .AddControllers()
+    .AddFluentValidation(config =>
+    {
+        config.RegisterValidatorsFromAssemblyContaining<BookCreateDtoValidator>();
+    });
 
 Log.Logger = new LoggerConfiguration()
     .MinimumLevel.Information()
