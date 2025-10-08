@@ -3,6 +3,7 @@ using Microsoft.AspNetCore.Mvc;
 using BookStoreApi.Models;
 using BookStoreApi.DTO;
 using BookStoreApi.Services;
+using Microsoft.AspNetCore.Authorization;
 
 namespace BookStoreApi.Controllers
 {
@@ -22,45 +23,13 @@ namespace BookStoreApi.Controllers
         }
 
         [HttpGet]
-        public IActionResult GetAll([FromQuery] int page = 1, [FromQuery] int pageSize = 5,
+        public async Task<IActionResult> GetAll([FromQuery] int page = 1, [FromQuery] int pageSize = 5,
             [FromQuery] string? title = null, [FromQuery] string? author = null)
         {
-            _logger.LogInformation("Fetching books with pagination and filtering");
-
-            // s Get queryable from service
-            var query = _bookService.GetBooksQueryable();
-
-            //  Applying filters
-            if (!string.IsNullOrEmpty(title))
-                query = query.Where(b => b.Title.Contains(title));
-
-            if (!string.IsNullOrEmpty(author))
-                query = query.Where(b => b.Author.Contains(author));
-
-            //  Total items before pagination
-            var totalItems = query.Count();
-
-            //  Total pages
-            var totalPages = (int)Math.Ceiling(totalItems / (double)pageSize);
-
-            //  Applying pagination
-            var books = query
-                .Skip((page - 1) * pageSize)
-                .Take(pageSize)
-                .ToList();
-
-            // Mapping to DTO and wrapping in PagedResponse
-            var response = new PagedResponse<BookDto>
-            {
-                TotalItems = totalItems,
-                TotalPages = totalPages,
-                CurrentPage = page,
-                PageSize = pageSize,
-                Items = _mapper.Map<IEnumerable<BookDto>>(books)
-            };
-
-            return Ok(response);
+            var pagedBooks = await _bookService.GetPagedBooksAsync(page, pageSize, title, author);
+            return Ok(pagedBooks);
         }
+
 
 
         [HttpGet("{id}")]
@@ -75,7 +44,8 @@ namespace BookStoreApi.Controllers
             }
             return Ok(_mapper.Map<BookStoreApi.DTO.BookDto>(book));
         }
-
+        
+        [Authorize(Roles = "Admin")]
         [HttpPost]
         public async Task<IActionResult> Create([FromBody] CreateBook dto)
         {
@@ -101,7 +71,8 @@ namespace BookStoreApi.Controllers
                 new { id = book.Id },
                 _mapper.Map<BookStoreApi.DTO.BookDto>(book));
         }
-
+            
+        [Authorize(Roles = "Admin")]
         [HttpPut("{id}")]
         public async Task<IActionResult> Update(int id, [FromBody] UpdateBook dto)
         {
@@ -122,7 +93,7 @@ namespace BookStoreApi.Controllers
             _logger.LogInformation("Book with ID {Id} updated successfully", id);
             return NoContent();
         }
-
+        [Authorize(Roles = "Admin")]
         [HttpDelete("{id}")]
         public async Task<IActionResult> Delete(int id)
         {

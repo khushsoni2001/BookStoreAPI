@@ -48,7 +48,7 @@ public class BookRepository : IBookRepository
         }
     }
 
-    //  search by book title
+    //  search book by its title
     public async Task<IEnumerable<Book>> SearchByNameAsync(string name)
     {
         return await _context.Books

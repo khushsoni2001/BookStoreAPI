@@ -1,3 +1,5 @@
+using BookStoreApi.DTO;
+
 namespace BookStoreApi.Services;
 using BookStoreApi.Models;
 
@@ -11,4 +13,6 @@ public interface IBookService
     Task<IEnumerable<Book>> SearchByNameAsync(string name);
 
     IQueryable<Book> GetBooksQueryable();
+    Task<PagedResponse<BookDto>> GetPagedBooksAsync(int page = 1, int pageSize = 5, string? title = null, string? author = null);
+
 }
